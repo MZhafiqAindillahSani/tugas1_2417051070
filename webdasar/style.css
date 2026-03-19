@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #580000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: #8d0000;
+    padding: 30px;
+    width: 320px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.profile {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid white;
+    object-fit: cover;
+}
+
+h1 {
+    margin: 10px 0 5px;
+}
+
+.desc {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+.btn {
+    display: block;
+    text-decoration: none;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    background: linear-gradient(to right, #ffa600, #ffa600);
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.note {
+    font-size: 12px;
+    color: hsl(0, 100%, 84%);
+}
+
+.gambar {
+    text-align: center;
+}
+
+.gambar img {
+    width: 100%;
+    max-width: 300px; 
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 10px auto;
+}
